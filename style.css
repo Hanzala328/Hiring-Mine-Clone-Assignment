@@ -1,0 +1,449 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+    color: white;
+}
+
+
+body {
+    background-image: linear-gradient(180deg, #212126 0%, #212126 69.79%, #212126 99.99%, #212126 100%);
+}
+
+
+
+
+
+
+
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    padding: 16px;
+
+
+}
+
+.logo img {
+    width: 186px;
+    height: 36px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 16px;
+    margin: 0;
+
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+
+
+
+
+
+.switchicon i {
+    font-size: 32px;
+    color: white;
+
+
+
+}
+
+.postjobbtn {
+    color: #6851ff !important;
+    font-weight: bold;
+
+}
+
+.herosection {
+    margin-top: 50px;
+    padding: 16px;
+
+}
+
+
+.herosection h1 {
+    color: white;
+    font-size: 80px;
+    text-align: center;
+    background: linear-gradient(106.43deg, #522fd4, #6bdcff 95.12%);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 800;
+
+}
+
+.webswitch {
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    /* width: 350px; */
+    margin: 0 auto;
+    padding: 6px;
+    width: max-content;
+    border-radius: 40px;
+    background-color: rgba(255, 255, 255, 0, 1);
+    transition: all 0.6s ease;
+}
+
+.webswitch:hover {
+    transform: scale(1.1);
+    box-shadow: rgb(104, 81, 255, 0.3) 0px 12px 40px;
+}
+
+
+
+
+.webswitch button {
+    width: 150px;
+    height: 60px;
+    border: none;
+    border-radius: 40px;
+    background-color: #522fd4;
+    color: white;
+    font-weight: bold;
+
+}
+
+.applybtn {
+    background-color: transparent !important;
+    color: #ffffffb3 !important;
+}
+
+.herosection .desc {
+    color: white;
+    text-align: center;
+    width: 60%;
+    margin: 30px auto;
+
+}
+
+.findbtn {
+    width: 150px;
+    height: 50px;
+    border-radius: 40px;
+    border: none;
+    display: block;
+    margin: 0 auto;
+    color: white;
+    background: linear-gradient(135deg, rgb(0, 168, 204), rgb(0, 151, 230));
+}
+
+.roles {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.roles h2 {
+    color: #522fd4;
+}
+
+.tabparent {
+    display: flex;
+    color: white;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 60%;
+
+}
+
+
+
+
+
+
+.roles .tab {
+    border: 1px solid #522fd4;
+    padding: 4px 12px;
+    border-radius: 8px;
+    width: max-content;
+
+
+
+}
+
+.tab p {
+    margin: 0;
+    font-size: 14px;
+    color: #522fd4;
+    font-weight: bold;
+}
+
+
+.centrelayout {
+    width: 65%;
+    margin: 0 auto;
+}
+
+
+.agentui {
+    margin-top: 20px;
+
+
+
+}
+
+
+.agentui h1 {
+    font-size: 50px;
+    text-align: center;
+    background: linear-gradient(106.43deg, #522fd4, #6bdcff 95.12%);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 800;
+
+
+
+}
+
+.chatbox {
+    border: 1px solid white;
+    border-radius: 8px;
+    margin-top: 20px;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+
+
+}
+
+.chatboxheader {
+    border-bottom: 1px solid white;
+    padding: 8px;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.chatboxheader i {
+    color: #522fd4;
+}
+
+
+
+.chatboxheader p {
+    margin: 0;
+
+}
+
+
+
+
+.chatboxbody {
+    border-bottom: 1px solid white;
+    padding: 8px;
+    flex: 8;
+}
+
+
+.chatboxbody p {
+    background-color: rgb(17 24 39 / var(--tw-bg-opacity, 1));
+    width: 60%;
+    padding: 24px;
+    border-radius: 15px;
+
+
+}
+
+
+
+.chatboxfooter {
+    padding: 8px;
+    flex: 1;
+    width: 100%;
+    display: flex;
+    gap: 25px;
+
+
+}
+
+.chatboxfooter input {
+    display: block;
+    width: 95%;
+    border: none;
+    outline: none;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background-color: transparent;
+    padding: 0 16px;
+    border-radius: 8px;
+    color: white;
+
+}
+
+.chatboxfooter .sendbtn {
+    width: 5%;
+    background-color: #522fd4;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    cursor: pointer;
+
+
+}
+
+.quickstepcontainer {
+    margin-top: 50px;
+}
+
+
+
+
+
+.stepcard {
+    border: 1px solid white;
+    text-align: center;
+    padding: 16px;
+    border-radius: 16px;
+}
+
+.h6 {
+
+    color: #522fd4;
+
+}
+
+.cardicn {
+    color: #522fd4;
+
+}
+
+.footerdiv {
+    padding-top: 80px;
+    padding-left: 80px;
+    max-width: 100%;
+    background: rgb(158, 12, 205);
+}
+
+.footerdiv div {
+    width: 40%;
+
+}
+
+
+.span1 span img {
+    margin-bottom: 10px;
+
+}
+
+.span1 span p {
+    font-family: "Roboto", sans-serif;
+    color: #fff;
+}
+
+.span2 img {
+    width: 30px;
+    height: 30px;
+}
+
+.span2 span h3 {
+    color: #fff;
+    font-family: "Roboto", sans-serif;
+    margin-top: 40px;
+}
+
+.span2 span span img {
+    margin-left: 20px;
+}
+
+
+.footerdiv {
+    position: relative;
+}
+
+.span3 {
+    position: absolute;
+    top: 80px;
+    right: 100px;
+
+}
+
+.span3 h4 {
+    color: #fff;
+    font-family: "Roboto", sans-serif;
+}
+
+.span3 a {
+    text-decoration: none;
+    color: #fff;
+    font-family: "Roboto", sans-serif;
+}
+
+.span3 a:hover {
+    text-decoration: underline;
+}
+
+.footerf {
+    max-width: 100%;
+}
+
+.footerfooter {
+    margin-top: 50px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    text-align: center;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    border-top: 1px solid #fff;
+}
+
+.footerfooter a {
+    font-family: "Roboto", sans-serif;
+    text-decoration: none;
+    color: #fff;
+
+}
+
+.footerfooter a:hover {
+    text-decoration: underline;
+
+}
+
+
+.footerfooter p {
+    font-family: "Roboto", sans-serif;
+    color: #fff;
+}
+
+
+.bannerdiv img {
+    width: 100%;
+}
+
+.dolldiv img {
+    width: 100%;
+}
+
+
+
+.dolldiv {
+    margin-top: 200px;
+}
+
+.dolldiv h1 {
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(106.43deg, #522fd4, #6bdcff 95.12%);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 800;
+    margin-bottom: 50px;
+
+}
